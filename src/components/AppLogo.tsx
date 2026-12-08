@@ -15,12 +15,13 @@ export const AppLogo: React.FC<{ className?: string }> = ({ className = 'h-4 w-4
       </linearGradient>
     </defs>
     <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#n3Grad)" />
-    {/* Flowing ink stroke */}
+    {/* Stitched ink wave */}
     <path
-      d="M16 46C22 46 25 40 31 40C37 40 39 45 48 45"
+      d="M15 46C21 46 25 40 31 40C37 40 40 45 49 45"
       stroke="#38bdf8"
       strokeWidth="4"
       strokeLinecap="round"
+      strokeDasharray="6 5"
     />
     {/* Stylus nib */}
     <path
@@ -28,17 +29,13 @@ export const AppLogo: React.FC<{ className?: string }> = ({ className = 'h-4 w-4
       fill="#ffffff"
     />
     <path d="M24.5 31.5L31.5 38.5" stroke="#4f46e5" strokeWidth="2" strokeLinecap="round" />
-    {/* Subtle '3' badge */}
-    <text
-      x="15"
-      y="25"
-      fill="#ffffff"
-      fillOpacity="0.92"
-      fontFamily="Segoe UI, sans-serif"
-      fontWeight="700"
-      fontSize="16"
-    >
-      3
-    </text>
+    {/* Stitched corner accent */}
+    <path
+      d="M14 16H22M14 23H19"
+      stroke="#ffffff"
+      strokeOpacity="0.88"
+      strokeWidth="3"
+      strokeLinecap="round"
+    />
   </svg>
 );

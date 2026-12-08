@@ -1,7 +1,7 @@
 {
-  "name": "note3-studio",
+  "name": "inkstiched",
   "version": "1.0.0",
-  "description": "Note 3 Studio — Minimal Windows whiteboard & PDF/PPTX annotation app inspired by Note 3 by Loft Tech",
+  "description": "Inkstiched — Minimal Windows whiteboard & PDF/PPTX annotation app",
   "main": "dist-electron/main.cjs",
   "type": "module",
   "scripts": {
@@ -39,8 +39,8 @@
     "wait-on": "^8.0.1"
   },
   "build": {
-    "appId": "com.note3studio.app",
-    "productName": "Note 3 Studio",
+    "appId": "com.inkstiched.app",
+    "productName": "Inkstiched",
     "directories": {
       "output": "release"
     },

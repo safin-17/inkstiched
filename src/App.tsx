@@ -230,9 +230,9 @@ export default function App() {
             return;
           }
           const res = await window.note3API.saveDialog({
-            title: forceSaveAs ? 'Save Note As' : 'Save Note 3 Notebook',
+            title: forceSaveAs ? 'Save Note As' : 'Save Inkstiched Notebook',
             defaultPath: `${state.title}.note3`,
-            filters: [{ name: 'Note 3 Notebook', extensions: ['note3'] }],
+            filters: [{ name: 'Inkstiched Notebook', extensions: ['note3'] }],
           });
           if (!res.canceled && res.filePath) {
             await window.note3API.writeFileBytes(res.filePath, bytes);

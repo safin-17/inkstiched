@@ -177,9 +177,9 @@ ipcMain.handle('dialog:openImport', async () => {
 ipcMain.handle('dialog:openNotebook', async () => {
   if (!mainWindow) return { canceled: true };
   const res = await dialog.showOpenDialog(mainWindow, {
-    title: 'Open Note 3 Notebook',
+    title: 'Open Inkstiched Notebook',
     properties: ['openFile'],
-    filters: [{ name: 'Note 3 Notebook', extensions: ['note3'] }],
+    filters: [{ name: 'Inkstiched Notebook', extensions: ['note3'] }],
   });
   if (res.canceled || res.filePaths.length === 0) {
     return { canceled: true };

@@ -40,10 +40,11 @@ function New-Note3Bitmap([int]$size) {
     )
     $g.FillPath($grad, $path)
 
-    # Cyan ink wave stroke
+    # Cyan stitched ink wave stroke
     $wavePen = New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb(255, 56, 189, 248), [Math]::Max(1.5, 4.0 * $s))
     $wavePen.StartCap = [System.Drawing.Drawing2D.LineCap]::Round
     $wavePen.EndCap = [System.Drawing.Drawing2D.LineCap]::Round
+    $wavePen.DashStyle = [System.Drawing.Drawing2D.DashStyle]::Dash
     $wavePath = New-Object System.Drawing.Drawing2D.GraphicsPath
     $wavePath.AddBezier(
         [float](16 * $s), [float](46 * $s),
@@ -75,14 +76,13 @@ function New-Note3Bitmap([int]$size) {
     $collarPen.EndCap = [System.Drawing.Drawing2D.LineCap]::Round
     $g.DrawLine($collarPen, [float](24.5 * $s), [float](31.5 * $s), [float](31.5 * $s), [float](38.5 * $s))
 
-    # '3' badge in top-left
-    if ($size -ge 24) {
-        $font = New-Object System.Drawing.Font("Segoe UI", [Math]::Max(6.0, 13.5 * $s), [System.Drawing.FontStyle]::Bold, [System.Drawing.GraphicsUnit]::Pixel)
-        $textBrush = New-Object System.Drawing.SolidBrush([System.Drawing.Color]::FromArgb(238, 255, 255, 255))
-        $g.DrawString("3", $font, $textBrush, [float](12 * $s), [float](10 * $s))
-        $font.Dispose()
-        $textBrush.Dispose()
-    }
+    # Stitched corner accent lines
+    $stitchPen = New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb(225, 255, 255, 255), [Math]::Max(1.2, 2.8 * $s))
+    $stitchPen.StartCap = [System.Drawing.Drawing2D.LineCap]::Round
+    $stitchPen.EndCap = [System.Drawing.Drawing2D.LineCap]::Round
+    $g.DrawLine($stitchPen, [float](14 * $s), [float](16 * $s), [float](22 * $s), [float](16 * $s))
+    $g.DrawLine($stitchPen, [float](14 * $s), [float](23 * $s), [float](19 * $s), [float](23 * $s))
+    $stitchPen.Dispose()
 
     $collarPen.Dispose()
     $wavePath.Dispose()

@@ -1,6 +1,6 @@
-# Note 3 Studio
+# Inkstiched
 
-A minimal Windows desktop whiteboard, PDF/PPTX annotation, and note-taking app inspired by **Note 3 by Loft Tech**.
+A minimal Windows desktop whiteboard, PDF/PPTX annotation, and note-taking app.
 
 ## Features
 - **8 Note 3 Brush Styles**: Hard Pen, Soft Pen, Calligraphy, Paintbrush, Chisel Highlighter (no overlap blotching), Tilt-aware Graphite Pencil, Fading Laser Pen, and Smart Pen (auto-snaps lines, circles, ellipses, triangles, and rectangles).

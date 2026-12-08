@@ -1,5 +1,9 @@
 @echo off
 cd /d "%~dp0"
+if exist "release\win-unpacked\Inkstiched.exe" (
+  start "" "release\win-unpacked\Inkstiched.exe"
+  exit /b 0
+)
 if exist "release\win-unpacked\Note 3 Studio.exe" (
   start "" "release\win-unpacked\Note 3 Studio.exe"
   exit /b 0
