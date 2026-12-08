@@ -1,5 +1,5 @@
 param(
-    [string]$OutDir = "D:\antigravityprojects\note3-app\build"
+    [string]$OutDir = (Join-Path (Split-Path -Parent $PSScriptRoot) "build")
 )
 
 $ErrorActionPreference = "Stop"
